@@ -8,7 +8,7 @@ export default function LegalPage() {
           Legal and Takedown
         </h1>
         <Link prefetch={false}
-          href="/"
+          href="/papers"
           className="rounded-md border border-border/60 px-3 py-1.5 text-sm text-muted-foreground hover:text-foreground"
         >
           Back

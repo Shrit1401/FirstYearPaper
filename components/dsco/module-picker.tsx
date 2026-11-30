@@ -35,7 +35,7 @@ export function ModulePicker({ modules }: { modules: Card[] }) {
 
       <header className="relative z-10 border-b border-border/40 bg-background/60 backdrop-blur-xl">
         <div className="mx-auto flex max-w-2xl items-center gap-2 px-4 py-3.5 sm:px-6">
-          <Link href="/" className="text-sm font-semibold tracking-tight">Papers</Link>
+          <Link href="/papers" className="text-sm font-semibold tracking-tight">Papers</Link>
           <span className="text-muted-foreground/40">·</span>
           <span className="truncate text-[11px] text-muted-foreground">DSCO slides</span>
         </div>

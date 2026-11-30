@@ -43,7 +43,7 @@ export function PageShell({
                   <BreadcrumbItem>
                     <BreadcrumbLink asChild>
                       <Link prefetch={false}
-                        href="/"
+                        href="/papers"
                         className="text-muted-foreground/55 transition-colors duration-100 hover:text-foreground"
                       >
                         Home

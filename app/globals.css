@@ -870,3 +870,17 @@ body {
 .cq-prose th, .cq-prose td { border: 1px solid var(--border); padding: 0.3em 0.65em; text-align: center; }
 .cq-prose .katex-display { margin: 0.5em 0; overflow-x: auto; overflow-y: hidden; padding: 0.15em 0; }
 .cq-prose .katex { font-size: 1.04em; }
+
+/* ── /thanks page ── */
+.thanks-in { animation: fade-up 500ms var(--ease-out) both; }
+.thanks-fade { mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
+.thanks-marquee { animation: thanks-marquee 50s linear infinite; }
+@media (hover: hover) and (pointer: fine) {
+  .thanks-fade:hover .thanks-marquee { animation-play-state: paused; }
+}
+@keyframes thanks-marquee { to { transform: translateX(-100%); } }
+@media (prefers-reduced-motion: reduce) {
+  .thanks-in { animation: fade-in 120ms ease both; }
+  .thanks-fade { overflow-x: auto; }
+  .thanks-marquee { animation: none; }
+}

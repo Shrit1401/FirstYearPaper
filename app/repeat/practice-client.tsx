@@ -70,7 +70,7 @@ export default function Practice({ papers }: { papers: MidsemPaper[] }) {
   return (
     <main className="mx-auto max-w-[1500px] px-5 py-10">
       <header className="flex flex-wrap items-center justify-between gap-4">
-        <Link prefetch={false} href="/" className="font-semibold">
+        <Link prefetch={false} href="/papers" className="font-semibold">
           papers
         </Link>
         <nav className="flex gap-5 text-sm">

@@ -76,7 +76,7 @@ export function BrowseClient({ years, papers }: Props) {
         <div className="mx-auto max-w-3xl px-4 py-3 sm:px-6">
           <div className="flex items-center gap-2">
             <Link prefetch={false}
-              href="/"
+              href="/papers"
               aria-label="Back home"
               className="flex size-9 shrink-0 items-center justify-center rounded-full border border-border/60 bg-card/70 text-muted-foreground transition-[background-color,color,border-color,opacity,transform] duration-150 hover:bg-muted/70 hover:text-foreground active:scale-[0.96]"
             >
