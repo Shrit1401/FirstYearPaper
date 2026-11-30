@@ -7,6 +7,7 @@ import { postHogEnabled } from "@/lib/client-analytics";
 
 function pageGroup(pathname: string) {
   if (pathname === "/") return "home";
+  if (pathname === "/papers") return "papers_home";
   if (pathname.startsWith("/browse")) return "browse";
   if (pathname.startsWith("/midsem")) return "midsem";
   if (pathname.startsWith("/repeat")) return "repeat";

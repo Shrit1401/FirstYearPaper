@@ -6,7 +6,7 @@ import { Footer } from "@/components/footer";
 
 export function ConditionalFooter() {
   const pathname = usePathname();
-  if (pathname?.startsWith("/repeat") || pathname?.startsWith("/midsem") || pathname?.startsWith("/dsco")) return null;
+  if (pathname?.startsWith("/repeat") || pathname?.startsWith("/midsem") || pathname?.startsWith("/dsco") || pathname === "/") return null;
 
   return (
     <>

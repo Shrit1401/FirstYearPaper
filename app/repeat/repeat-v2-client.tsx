@@ -297,7 +297,7 @@ export default function RepeatV2Client({ initialPaperId = "", initialSource = ""
         {subjects.filter(item => item.name.toLowerCase().includes(subjectSearch.toLowerCase())).map(item => <button key={item.name} className="repeat-subject" aria-current={item.name === subject} onClick={() => changeSubject(item.name)}>{/math|\bem\b|\bcm\b/i.test(item.name) ? <Sigma size={15} /> : <BookOpen size={14} />}<span>{titleCase(item.name)}</span><span className="repeat-subject-count">{item.count}</span></button>)}
         {catalog && !subjects.some(item => item.name.toLowerCase().includes(subjectSearch.toLowerCase())) && <p className="px-3 py-6 text-xs text-[#a3a3a3]">No subjects found.</p>}
       </nav>
-      <div className="repeat-sidebar-bottom"><Link prefetch={false} href="/" className="inline-flex items-center gap-2"><ArrowLeft size={12} /> Back to Papers</Link></div>
+      <div className="repeat-sidebar-bottom"><Link prefetch={false} href="/papers" className="inline-flex items-center gap-2"><ArrowLeft size={12} /> Back to Papers</Link></div>
       <Button variant="ghost" size="icon" className="repeat-mobile-menu absolute right-3 top-3" aria-label="Close subjects" onClick={() => setSidebarOpen(false)}><PanelLeftClose size={17} /></Button>
     </aside>
     <div ref={workspaceRef} className="repeat-workspace">

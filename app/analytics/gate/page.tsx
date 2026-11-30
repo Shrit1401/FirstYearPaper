@@ -86,7 +86,7 @@ function AnalyticsGateForm() {
 
           <p className="mt-6 text-center text-xs text-muted-foreground">
             <Link prefetch={false}
-              href="/"
+              href="/papers"
               className="text-[#5dd1b2] underline-offset-4 transition-[opacity,colors] duration-150 ease-out hover:underline hover:opacity-90"
             >
               Back home
